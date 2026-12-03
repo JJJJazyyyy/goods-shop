@@ -1,0 +1,100 @@
+{
+  "brand": "Atelier Lune",
+  "tagline": "Leather Studio",
+  "description": "한 땀씩 손으로 완성하는 가죽 굿즈 아틀리에. 오래 들수록 아름다워지는 가방과 소품을 만듭니다.",
+  "domain": "",
+  "search_engines": true,
+
+  "kakao_url": "",
+  "kakao_label": "카톡 문의",
+  "order_button": "카카오톡으로 주문하기",
+  "order_copy_hint": "상품 이름과 주소가 복사됐어요. 카톡 창에 붙여 넣어 보내 주세요.",
+  "soldout_button": "카카오톡으로 재입고 문의",
+  "hours": "평일 10:00–18:00 · 점심 12:30–13:30 · 주말·공휴일 휴무",
+
+  "biz": {
+    "상호": "아틀리에 룬 (Atelier Lune)",
+    "대표": "홍길동",
+    "사업자등록번호": "000-00-00000",
+    "통신판매업신고": "제0000-서울성동-0000호",
+    "주소": "서울특별시 성동구 성수이로 00, 0층",
+    "고객센터": "02-000-0000",
+    "이메일": "hello@example.com",
+    "개인정보관리책임자": "홍길동"
+  },
+
+  "product_notes": [
+    "전 상품 무료배송",
+    "주문·결제는 카카오톡으로 안내해 드려요",
+    "재고 상품 2~3일 내 출고",
+    "이니셜 각인 무료",
+    "더스트백·쇼핑백 포함"
+  ],
+
+  "menu": [
+    { "label": "ABOUT", "link": "about.html" },
+    { "label": "SHOP", "link": "shop.html", "children": "product_categories" },
+    { "label": "JOURNAL", "link": "journal.html", "children": "journal_categories" },
+    { "label": "REVIEW", "link": "reviews.html" },
+    { "label": "FAQ", "link": "index.html#faq" }
+  ],
+  "footer_menu": [
+    { "label": "About", "link": "about.html" },
+    { "label": "배송·교환 안내", "link": "shipping-return.html" },
+    { "label": "이용약관", "link": "terms.html" },
+    { "label": "개인정보처리방침", "link": "privacy-policy.html" },
+    { "label": "고객 후기", "link": "reviews.html" },
+    { "label": "Journal", "link": "journal.html" }
+  ],
+
+  "home": {
+    "slides": [
+      { "image": "hero1.jpg", "image_mobile": "hero1m.jpg", "title": "오래 들수록 아름다워지는 가방", "sub": "한 땀씩 손으로 완성하는 아틀리에의 첫 컬렉션.\n매일 드는 가방이 가장 좋은 가방이 되도록 만듭니다.", "button": "컬렉션 보기", "link": "shop.html" },
+      { "image": "hero2.jpg", "image_mobile": "hero2m.jpg", "title": "처음 가죽을 고른다면", "sub": "가죽의 결, 무게, 관리법까지.\n고르기 전에 꼭 알아 두면 좋은 이야기를 모았습니다.", "button": "가이드 읽기", "link": "journal.html" },
+      { "image": "hero3.jpg", "image_mobile": "hero3m.jpg", "title": "컬러 가이드", "sub": "옷장과 가장 잘 어울리는 색을 찾는 방법.\n시즌마다 새로운 색을 소개합니다.", "button": "보러가기", "link": "journal.html" }
+    ],
+    "video": {
+      "eyebrow": "VIDEO ARCHIVE",
+      "title": "사진으로는 보이지 않는\n디테일까지 확인해보세요",
+      "text": "완성된 제품의 디테일과 마감,\n출고 전 모습을 영상으로 기록합니다.",
+      "link": "journal.html",
+      "items": [
+        { "image": "video1.jpg", "youtube": "" },
+        { "image": "video2.jpg", "youtube": "" },
+        { "image": "video3.jpg", "youtube": "" }
+      ]
+    },
+    "new_title": "New Arrivals",
+    "new_count": 12,
+    "category_count": 4,
+    "journal_title": "고민될 땐, 여기부터",
+    "journal_sub": "처음 고르는 분들이 가장 많이 묻는 이야기",
+    "story": {
+      "image": "story.jpg",
+      "eyebrow": "THE ATELIER",
+      "title": "보이지 않는 곳까지\n같은 정성으로",
+      "text": "재단, 엣지 마감, 새들 스티치까지 모든 공정을 아틀리에에서 직접 진행합니다.\n안감과 바느질처럼 눈에 잘 띄지 않는 부분에 더 많은 시간을 씁니다.",
+      "steps": ["재단", "엣지 마감", "새들 스티치", "검수·출고"],
+      "button": "ABOUT 보기",
+      "link": "about.html"
+    },
+    "review": {
+      "image": "review.jpg",
+      "eyebrow": "CUSTOMER REVIEW",
+      "quote": "\"사진으로 봤던 것보다\n가죽과 마감이 훨씬\n만족스러웠어요.\"",
+      "button": "고객 후기 전체 보기",
+      "link": "reviews.html"
+    }
+  },
+
+  "faq": [
+    ["주문은 어떻게 하나요?", "상품 페이지의 '카카오톡으로 주문하기' 버튼을 눌러 주세요. 상품 이름이 자동으로 복사되니 카톡 창에 붙여 넣어 보내 주시면 돼요. 색상·수량·각인을 확인한 뒤 결제 방법을 안내해 드립니다."],
+    ["결제는 어떻게 하나요?", "카카오톡으로 주문 내용을 확인한 뒤 입금 계좌를 알려 드려요. 계좌이체(무통장입금)로 결제하시면 되고, 3일 안에 입금이 확인되면 바로 출고 준비를 시작합니다."],
+    ["현금영수증을 받을 수 있나요?", "네. 주문할 때 카카오톡으로 휴대폰 번호(소득공제용) 또는 사업자등록번호(지출증빙용)를 알려 주시면 입금 확인 후 발급해 드려요."],
+    ["배송비는 얼마인가요?", "전 상품 무료배송입니다. 제주·도서산간 지역도 추가 배송비가 없습니다."],
+    ["배송은 얼마나 걸리나요?", "재고 상품은 결제 후 영업일 기준 2~3일 안에 출고됩니다. 주문 제작 상품은 약 2~3주가 걸립니다."],
+    ["각인 서비스가 있나요?", "이니셜 각인(영문 3자 이내)을 무료로 해 드립니다. 주문할 때 카카오톡으로 알려 주세요."],
+    ["교환·반품은 어떻게 하나요?", "상품 수령 후 7일 이내 카카오톡 상담으로 접수해 주세요. 각인·주문 제작 상품은 교환·반품이 어렵습니다."],
+    ["가죽 관리는 어떻게 하나요?", "물기는 마른 천으로 바로 닦아 주시고, 보관할 때는 더스트백에 넣어 직사광선을 피해 주세요. 자세한 방법은 저널의 관리 가이드를 참고해 주세요."]
+  ]
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "p01",
+    "name": "데일리 토트 32 — 카멜",
+    "category": "bags",
+    "price": 389000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "부드러운 소가죽으로 만든 32cm 토트. A4 서류와 13인치 노트북이 들어갑니다.",
+    "images": [
+      "p01.jpg",
+      "p01-2.jpg",
+      "p01-3.jpg",
+      "p01-4.jpg",
+      "p01-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p02",
+    "name": "데일리 토트 24 — 블랙",
+    "category": "bags",
+    "price": 329000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "같은 디자인을 24cm로 줄인 미니 토트. 휴대폰, 지갑, 파우치가 넉넉히 들어갑니다.",
+    "images": [
+      "p02.jpg",
+      "p02-2.jpg",
+      "p02-3.jpg",
+      "p02-4.jpg",
+      "p02-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p03",
+    "name": "플랩 숄더백 26 — 크림",
+    "category": "bags",
+    "price": 359000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "마그네틱 잠금의 플랩 숄더백. 스트랩 길이를 3단계로 조절할 수 있습니다.",
+    "images": [
+      "p03.jpg",
+      "p03-2.jpg",
+      "p03-3.jpg",
+      "p03-4.jpg",
+      "p03-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p04",
+    "name": "버킷백 — 버건디",
+    "category": "bags",
+    "price": 299000,
+    "sale_price": 269000,
+    "price_text": "",
+    "short": "복조리 형태의 버킷백. 안쪽 지퍼 포켓과 분리형 파우치가 함께 들어 있습니다.",
+    "images": [
+      "p04.jpg",
+      "p04-2.jpg",
+      "p04-3.jpg",
+      "p04-4.jpg",
+      "p04-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p05",
+    "name": "카드 홀더 — 에토프",
+    "category": "small-leather",
+    "price": 89000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "카드 6장과 접은 지폐가 들어가는 슬림 카드 홀더.",
+    "images": [
+      "p05.jpg",
+      "p05-2.jpg",
+      "p05-3.jpg",
+      "p05-4.jpg",
+      "p05-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p06",
+    "name": "하프 월렛 — 네이비",
+    "category": "small-leather",
+    "price": 129000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "동전 지퍼 칸이 있는 반지갑. 이니셜 각인이 가능합니다.",
+    "images": [
+      "p06.jpg",
+      "p06-2.jpg",
+      "p06-3.jpg",
+      "p06-4.jpg",
+      "p06-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p07",
+    "name": "키 파우치 — 로즈",
+    "category": "small-leather",
+    "price": 69000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "열쇠와 립밤을 함께 넣는 작은 파우치. 가방 고리에 걸 수 있습니다.",
+    "images": [
+      "p07.jpg",
+      "p07-2.jpg",
+      "p07-3.jpg",
+      "p07-4.jpg",
+      "p07-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p08",
+    "name": "실크 트윌리 — 아이보리",
+    "category": "accessories",
+    "price": 79000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "가방 손잡이나 목에 두르는 실크 트윌리 스카프.",
+    "images": [
+      "p08.jpg",
+      "p08-2.jpg",
+      "p08-3.jpg",
+      "p08-4.jpg",
+      "p08-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p09",
+    "name": "레더 백 참 — 브라운",
+    "category": "accessories",
+    "price": 59000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "가방에 포인트를 주는 가죽 참. 골드 링 고리.",
+    "images": [
+      "p09.jpg",
+      "p09-2.jpg",
+      "p09-3.jpg",
+      "p09-4.jpg",
+      "p09-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p10",
+    "name": "레더 브레이슬릿",
+    "category": "accessories",
+    "price": 99000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "두 겹으로 감는 가죽 팔찌. 골드 버클.",
+    "images": [
+      "p10.jpg",
+      "p10-2.jpg",
+      "p10-3.jpg",
+      "p10-4.jpg",
+      "p10-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p11",
+    "name": "캔들 — 시더우드",
+    "category": "objet",
+    "price": 49000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "시더우드와 앰버 향의 소이 캔들. 약 45시간 연소.",
+    "images": [
+      "p11.jpg",
+      "p11-2.jpg",
+      "p11-3.jpg",
+      "p11-4.jpg",
+      "p11-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  },
+  {
+    "id": "p12",
+    "name": "레더 트레이 — 오크",
+    "category": "objet",
+    "price": 119000,
+    "sale_price": null,
+    "price_text": "",
+    "short": "현관이나 화장대에 두는 가죽 트레이. 열쇠·액세서리 정리용.",
+    "images": [
+      "p12.jpg",
+      "p12-2.jpg",
+      "p12-3.jpg",
+      "p12-4.jpg",
+      "p12-5.jpg"
+    ],
+    "soldout": false,
+    "hidden": false
+  }
+]

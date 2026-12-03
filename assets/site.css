@@ -1,0 +1,93 @@
+/* HTML 쇼핑몰 전용 추가 스타일 (style.css는 워드프레스 테마와 같은 파일) */
+
+/* ---------- 상품 사진 ---------- */
+.woocommerce div.product div.images.gs-gallery { min-width: 0; opacity: 1 !important; }
+.gs-gallery__stage { position: relative; }
+.gs-gallery__main {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  background: var(--cream); overscroll-behavior-x: contain;
+}
+.gs-gallery__main::-webkit-scrollbar { display: none; }
+.gs-gallery__slide { flex: 0 0 100%; margin: 0; aspect-ratio: 4 / 5; scroll-snap-align: start; cursor: zoom-in; }
+.woocommerce div.product div.images .gs-gallery__slide img { width: 100%; height: 100%; object-fit: cover; }
+.gs-gallery__arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%;
+  display: grid; place-items: center; background: rgba(255,255,255,.82); color: var(--ink); cursor: pointer;
+  opacity: 0; transition: opacity .3s, background .3s;
+}
+.gs-gallery__arrow--prev { left: 14px; }
+.gs-gallery__arrow--next { right: 14px; }
+.gs-gallery__stage:hover .gs-gallery__arrow, .gs-gallery__arrow:focus-visible { opacity: 1; }
+.gs-gallery__arrow:hover { background: #fff; }
+.gs-gallery__count {
+  position: absolute; right: 12px; bottom: 12px; padding: 4px 10px; border-radius: 999px;
+  background: rgba(26,24,22,.55); color: #fff; font-size: 11px; letter-spacing: .06em; display: none;
+}
+.gs-gallery__count b { font-weight: 600; }
+.woocommerce div.product div.images .flex-control-thumbs li img.flex-active { outline: 1px solid var(--ink); outline-offset: -1px; }
+
+/* 크게 보기 */
+.gs-lightbox { position: fixed; inset: 0; z-index: 110; display: grid; place-items: center; background: rgba(20,18,16,.94); color: #fff; animation: gsFade .25s; }
+.gs-lightbox[hidden] { display: none; }
+.gs-lightbox img { max-width: min(92vw, 1100px); max-height: 90vh; width: auto; height: auto; object-fit: contain; cursor: default; }
+.gs-lightbox__arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 56px; border: 0; background: none; color: #fff; cursor: pointer; display: grid; place-items: center; opacity: .75; }
+.gs-lightbox__arrow:hover { opacity: 1; }
+.gs-lightbox__arrow .gs-i { width: 34px; height: 34px; }
+.gs-lightbox__arrow--prev { left: 12px; }
+.gs-lightbox__arrow--next { right: 12px; }
+
+/* ---------- 주문 영역 ---------- */
+.gs-summary-rating { display: inline-flex; align-items: center; gap: 10px; margin: -4px 0 14px; font-size: 12px; color: var(--muted); }
+.gs-summary-rating:hover { color: var(--ink); }
+.gs-order { min-height: 58px; margin-top: 0; font-size: 15px; letter-spacing: .02em; gap: 10px; border-radius: 0; }
+.gs-order svg { width: 22px; height: 22px; }
+.gs-order-hint { margin: 10px 0 0; font-size: 12px; color: var(--muted); text-align: center; }
+.gs-soldout-note { margin: 0 0 14px; padding: 12px 16px; background: var(--cream); font-size: 13px; color: var(--ink-2); }
+.woocommerce div.product.outofstock p.price { color: var(--muted) !important; }
+
+/* 카드: 할인·품절 표시 */
+.woocommerce ul.products li.product { position: relative; }
+.woocommerce ul.products li.product .onsale { position: absolute; z-index: 2; }
+.woocommerce ul.products li.product .onsale.gs-soldout { background: var(--ink) !important; color: #fff !important; }
+.woocommerce ul.products li.product.outofstock .gs-thumb img { filter: grayscale(.35); opacity: .75; }
+.woocommerce ul.products li.product[hidden] { display: none !important; }
+
+/* ---------- 상품 목록 위 막대 ---------- */
+.gs-shop-main .page-title { text-align: center; }
+.gs-shopcats { margin: 18px 0 40px; }
+.gs-shop-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+.woocommerce .gs-shop-bar .woocommerce-result-count, .woocommerce .gs-shop-bar .woocommerce-ordering { float: none; margin: 0; }
+.gs-search-note { margin: -10px 0 28px; font-size: 14px; color: var(--ink-2); }
+.gs-shop-main .gs-empty { margin-top: 12px; }
+
+/* 상품 상세: 탭이 하나뿐이면 가운데 */
+.woocommerce div.product .woocommerce-tabs .panel[hidden] { display: none; }
+
+/* ---------- 글 ---------- */
+.gs-post__title { font-family: var(--sans); font-weight: 600; font-size: clamp(26px, 3vw, 40px); letter-spacing: -.04em; }
+.gs-page__head .gs-eyebrow a:hover { opacity: .7; }
+.gs-404 .gs-center { margin-top: 24px; }
+.gs-404 .gs-btn { margin: 0 4px 8px; }
+
+/* ---------- 알림 ---------- */
+.gs-toast {
+  position: fixed; left: 50%; bottom: 96px; z-index: 120; max-width: calc(100vw - 32px);
+  padding: 12px 20px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; line-height: 1.5; text-align: center;
+  opacity: 0; transform: translate(-50%, 12px); pointer-events: none; transition: opacity .35s var(--ease), transform .35s var(--ease);
+}
+.gs-toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+
+/* 메인 배너 위 투명 헤더일 때 아이콘이 둘뿐이라 로고 폭 보정 */
+.gs-header__icons { min-width: 120px; justify-content: flex-end; }
+
+@media (max-width: 900px) {
+  .gs-gallery__count { display: block; }
+  .gs-gallery__arrow { display: none; }
+  .gs-header__icons { min-width: 0; }
+  .woocommerce div.product div.images.gs-gallery { margin: 0 -20px !important; width: auto !important; }
+  .woocommerce div.product div.images .flex-control-thumbs { padding: 0 20px; }
+  .gs-shopcats { margin: 8px -20px 28px; padding: 0 20px; }
+}
+@media (max-width: 760px) {
+  .gs-shopcats { justify-content: flex-start; }
+}

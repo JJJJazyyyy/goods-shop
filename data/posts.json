@@ -1,0 +1,56 @@
+[
+  {
+    "id": "01",
+    "title": "첫 가죽 가방, 어떤 가죽을 골라야 할까",
+    "category": "guide",
+    "date": "2026.11.01",
+    "excerpt": "결이 살아 있는 가죽과 매끈한 가죽의 차이, 그리고 생활 방식에 맞는 선택법.",
+    "cover": "01.jpg",
+    "hidden": false
+  },
+  {
+    "id": "02",
+    "title": "가죽 제품 오래 쓰는 관리법 5가지",
+    "category": "care",
+    "date": "2026.11.06",
+    "excerpt": "비 오는 날, 보관할 때, 얼룩이 생겼을 때. 상황별로 정리했습니다.",
+    "cover": "02.jpg",
+    "hidden": false
+  },
+  {
+    "id": "03",
+    "title": "사이즈 가이드: 24 · 26 · 32 무엇이 다를까",
+    "category": "guide",
+    "date": "2026.11.11",
+    "excerpt": "실제로 넣어 본 소지품 사진과 함께 사이즈별 수납력을 비교합니다.",
+    "cover": "03.jpg",
+    "hidden": false
+  },
+  {
+    "id": "04",
+    "title": "트윌리 하나로 가방 분위기 바꾸기",
+    "category": "style",
+    "date": "2026.11.16",
+    "excerpt": "손잡이에 감는 법, 리본으로 묶는 법, 스트랩처럼 쓰는 법.",
+    "cover": "04.jpg",
+    "hidden": false
+  },
+  {
+    "id": "05",
+    "title": "현관을 정돈하는 작은 습관, 레더 트레이",
+    "category": "objet",
+    "date": "2026.11.21",
+    "excerpt": "열쇠와 액세서리를 한 곳에 두는 것만으로 달라지는 아침.",
+    "cover": "05.jpg",
+    "hidden": false
+  },
+  {
+    "id": "06",
+    "title": "아틀리에 노트: 가방 하나가 완성되기까지",
+    "category": "atelier",
+    "date": "2026.11.26",
+    "excerpt": "재단부터 검수까지, 하나의 가방이 만들어지는 열두 단계.",
+    "cover": "06.jpg",
+    "hidden": false
+  }
+]

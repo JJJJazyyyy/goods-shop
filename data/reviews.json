@@ -1,0 +1,92 @@
+[
+  {
+    "product": "p01",
+    "name": "김*연",
+    "date": "2026.11.28",
+    "rating": 5,
+    "text": "사진으로 봤던 것보다 가죽과 마감이 훨씬 만족스러웠어요. 매일 들고 다니는데 손에 닿는 느낌이 좋아요.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p01",
+    "name": "이*민",
+    "date": "2026.11.25",
+    "rating": 5,
+    "text": "노트북이 들어가는 사이즈라 출근용으로 샀는데 생각보다 가벼워서 놀랐어요.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p02",
+    "name": "최*아",
+    "date": "2026.11.19",
+    "rating": 4,
+    "text": "미니 사이즈인데 생각보다 많이 들어가요. 각인도 예쁘게 해 주셨어요.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p03",
+    "name": "박*진",
+    "date": "2026.11.22",
+    "rating": 5,
+    "text": "크림 컬러가 화면보다 조금 더 따뜻한 톤이에요. 오히려 더 마음에 듭니다.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p04",
+    "name": "윤*서",
+    "date": "2026.11.10",
+    "rating": 5,
+    "text": "버건디 색이 은은하게 고급스러워요. 분리형 파우치가 은근히 유용합니다.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p05",
+    "name": "정*우",
+    "date": "2026.11.16",
+    "rating": 5,
+    "text": "선물용으로 구매했는데 포장이 정말 고급스러워요. 받는 사람이 아주 좋아했습니다.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p06",
+    "name": "한*희",
+    "date": "2026.11.13",
+    "rating": 5,
+    "text": "바느질이 정말 촘촘해요. 오래 쓸 수 있을 것 같아요.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p08",
+    "name": "서*린",
+    "date": "2026.11.07",
+    "rating": 4,
+    "text": "트윌리 감촉이 부드럽고 광택이 예뻐요. 가방 손잡이에 감았더니 분위기가 달라졌어요.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p11",
+    "name": "임*은",
+    "date": "2026.11.01",
+    "rating": 5,
+    "text": "향이 은은하게 오래가요. 다른 향도 나오면 좋겠어요.",
+    "verified": true,
+    "reply": ""
+  },
+  {
+    "product": "p12",
+    "name": "오*준",
+    "date": "2026.11.04",
+    "rating": 5,
+    "text": "현관에 두고 열쇠 트레이로 쓰는데 집 분위기가 한층 정돈된 느낌이에요.",
+    "verified": true,
+    "reply": ""
+  }
+]

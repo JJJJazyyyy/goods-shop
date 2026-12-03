@@ -1,0 +1,42 @@
+{
+  "products": [
+    {
+      "id": "bags",
+      "name": "백"
+    },
+    {
+      "id": "small-leather",
+      "name": "스몰 레더"
+    },
+    {
+      "id": "accessories",
+      "name": "액세서리"
+    },
+    {
+      "id": "objet",
+      "name": "오브제"
+    }
+  ],
+  "journal": [
+    {
+      "id": "guide",
+      "name": "가이드"
+    },
+    {
+      "id": "care",
+      "name": "관리"
+    },
+    {
+      "id": "style",
+      "name": "스타일"
+    },
+    {
+      "id": "atelier",
+      "name": "아틀리에"
+    },
+    {
+      "id": "objet",
+      "name": "오브제"
+    }
+  ]
+}
