@@ -45,7 +45,10 @@ def content(kind, key):
     if not os.path.exists(path):
         return ''
     with open(path, encoding='utf-8') as f:
-        return f.read().strip()
+        text = f.read().strip()
+    # 본문 속 {{상호}} {{대표}} {{고객센터}} {{이메일}} {{브랜드}} 등은 site.json 값으로 바꾼다
+    values = dict(S.get('biz', {}), 브랜드=S.get('brand', ''))
+    return re.sub(r'\{\{([^{}]+)\}\}', lambda m: html.escape(str(values.get(m.group(1).strip(), m.group(0)))), text)
 
 
 S = load('site.json')
@@ -240,6 +243,13 @@ def menu_html(drawer=False):
     return '\n'.join(out)
 
 
+def logo_html():
+    """site.json의 logo(assets/ 안의 그림 파일)가 있으면 그림, 없으면 브랜드명 글자."""
+    if S.get('logo') and os.path.exists(os.path.join(ROOT, 'assets', S['logo'])):
+        return '<img src="assets/%s" alt="%s">' % (e(S['logo']), e(S['brand']))
+    return '<span class="gs-logo__word">%s</span>%s' % (e(S['brand']), ('<span class="gs-logo__tag">%s</span>' % e(S['tagline'])) if S.get('tagline') else '')
+
+
 def page(path, title, body, desc='', body_class='', og_image='', full_title=False):
     t = title if full_title else ('%s – %s' % (title, S['brand']) if title else S['brand'])
     desc = desc or S.get('description', '')
@@ -277,7 +287,7 @@ def page(path, title, body, desc='', body_class='', og_image='', full_title=Fals
 <a class="skip-link screen-reader-text" href="#main">본문으로 건너뛰기</a>
 <header class="gs-header" id="gs-header">
 	<div class="gs-header__inner">
-		<a class="gs-logo" href="index.html" aria-label="{e(S['brand'])} 홈"><span class="gs-logo__word">{e(S['brand'])}</span>{('<span class="gs-logo__tag">%s</span>' % e(S['tagline'])) if S.get('tagline') else ''}</a>
+		<a class="gs-logo" href="index.html" aria-label="{e(S['brand'])} 홈">{logo_html()}</a>
 		<nav class="gs-nav" aria-label="주 메뉴">
 {menu_html()}
 		</nav>
@@ -650,6 +660,11 @@ for name in os.listdir(DIST):
     else:
         os.remove(p)
 shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(DIST, 'assets'))
+# 브라우저 탭 아이콘: 브랜드명 첫 글자
+with open(os.path.join(DIST, 'assets', 'favicon.svg'), 'w', encoding='utf-8') as f:
+    f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1a1816"/>'
+            '<text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#f5f0e9">%s</text></svg>\n'
+            % e((S.get('brand') or 'S').strip()[:1].upper()))
 build_images()
 build_home()
 build_shop()

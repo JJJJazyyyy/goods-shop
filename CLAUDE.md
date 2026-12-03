@@ -66,6 +66,14 @@ python tools/add_product.py --name "상품 이름" --category bags --price 38900
 ### 카테고리 추가
 `data/categories.json`의 `products`(상품) 또는 `journal`(글)에 `{"id": "영어소문자", "name": "보일 이름"}` 추가. 메뉴에 자동으로 생겨요(상품·글이 1개 이상일 때).
 
+### 브랜드명 바꾸기
+`data/site.json` 한 곳만 바꾸면 사이트 전체(머리글·바닥글·탭 제목·약관·개인정보처리방침)에 반영돼요.
+- `brand`: 로고 자리에 보이는 이름(영문 권장), `tagline`: 로고 아래 작은 글씨(비우면 안 보임)
+- `biz.상호`: 법적 상호(약관·개인정보처리방침 문장에 자동으로 들어감)
+- `description`: 검색·공유 미리보기에 나오는 한두 줄 소개
+- 로고 그림이 있으면 `assets/`에 넣고 `"logo": "logo.png"` (투명 배경 PNG·SVG 권장, 높이 44px로 보임)
+- 바꾼 뒤 `grep -rn "예전이름" data content`로 남은 곳이 없는지 확인. 소개 글(`content/pages/about.html`, 메인 문구 `home`)에 브랜드 이야기를 직접 쓴 부분은 사람에게 물어보고 고친다.
+
 ### 카톡 주소 · 사업자 정보 · 배너 · FAQ
 `data/site.json`
 - `kakao_url`: 개인 카톡 QR 링크나 1:1 오픈채팅 주소(https://open.kakao.com/o/…). **비어 있으면 주문 버튼이 "준비 중" 안내만 띄워요.**
@@ -75,6 +83,15 @@ python tools/add_product.py --name "상품 이름" --category bags --price 38900
 - `faq`: [질문, 답] 목록.
 - `domain`: 도메인을 연결했으면 `example.com` 형식으로. 넣으면 CNAME·sitemap.xml이 자동으로 만들어져요.
 - `search_engines`: false면 검색엔진에 안 나오게.
+
+## 새 컴퓨터에서 처음 시작할 때
+- `git clone https://github.com/JJJJazyyyy/goods-shop.git` → `pip install pillow`
+- 올리기 권한: `gh auth login`(GitHub CLI) 또는 git push 때 뜨는 브라우저 로그인으로 **사람이 직접** 로그인한다.
+- 작업 전에는 항상 `git pull`로 최신 상태를 받는다(사장님·관리자 둘이 고칠 수 있으므로).
+- 사람이 처음이면 `관리자_시작안내.md`를 쉬운 말로 안내한다.
+
+## 되돌리기
+- "방금 올린 거 되돌려줘" → `git log --oneline -5`로 보여 주고, 확인받은 뒤 `git revert <커밋>` → `git push`.
 
 ## 꼭 지킬 것
 - 명품 브랜드명·모델명, "정품 비교자료" 같은 표현은 쓰지 않는다(상품명·글·후기 모두).
